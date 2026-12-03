@@ -3,4 +3,27 @@ layout: default
 title: Research
 permalink: /research/
 ---
-<h1>Research</h1><p class="intro">Our work connects mathematical foundations with practical algorithms for reliable information processing.</p>{% for item in site.data.research %}<section class="entry"><h2>{{ item.title }}</h2><p>{{ item.detail }}</p></section>{% endfor %}
+<h1>Research</h1>
+<p class="intro">Our research focuses on the theory and algorithms of error correction in classical and quantum systems.</p>
+<section class="entry">
+  <h2>Classical Error Correction</h2>
+  <p>We study the construction, analysis, and decoding of error-correcting codes for reliable communication and information processing.</p>
+  <p><strong>Research topics</strong></p>
+  <ul>
+    <li>Polar codes and code constructions</li>
+    <li>Finite-length performance and scaling laws</li>
+    <li>Weight distributions of error-correcting codes</li>
+    <li>Efficient decoding algorithms</li>
+  </ul>
+</section>
+<section class="entry">
+  <h2>Quantum Error Correction</h2>
+  <p>We investigate the theory and design of quantum error-correcting codes and efficient decoding algorithms, with the goal of enabling scalable fault-tolerant quantum computation.</p>
+  <p><strong>Research topics</strong></p>
+  <ul>
+    <li>Quantum low-density parity-check (QLDPC) codes</li>
+    <li>Iterative decoding and quantum degeneracy</li>
+    <li>Erasure thresholds and asymptotic code performance</li>
+    <li>Circuit-level decoding and fault-tolerant quantum computation</li>
+  </ul>
+</section>
