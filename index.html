@@ -1,5 +1,6 @@
 ---
 layout: default
 title: Home
+permalink: /
 ---
 <section class="hero"><div><div class="eyebrow">Information · Coding · Computation</div><h1>Reliable information in a noisy world.</h1><p>We study the mathematical and algorithmic foundations of reliable communication and computation, across classical and quantum systems.</p><p class="tag">Electrical &amp; Computer Engineering · Texas A&amp;M University</p><div class="links"><a class="primary" href="{{ '/research/' | relative_url }}">Explore our research</a><a class="secondary" href="{{ '/opening/' | relative_url }}">Join the group →</a></div></div><img src="{{ '/assets/images/network.svg' | relative_url }}" alt="Abstract coding graph"></section><h2>Research directions</h2><div class="tiles">{% for item in site.data.research %}<article class="tile"><div class="num">0{{ forloop.index }}</div><h3>{{ item.title }}</h3><p>{{ item.summary }}</p></article>{% endfor %}</div><h2>About the group</h2><p>Led by Hanwen Yao, the group brings together ideas from information theory, coding theory, algorithms and quantum computing. The group is being established at Texas A&amp;M University, with a planned start in January 2027.</p><a href="{{ '/group/' | relative_url }}">Meet the group →</a>
