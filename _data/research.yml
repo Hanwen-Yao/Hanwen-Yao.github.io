@@ -1,0 +1,12 @@
+- title: Information theory
+  summary: Fundamental limits of reliable communication and computation.
+  detail: We study the interplay between information-theoretic limits, probabilistic models and efficient algorithms.
+- title: Classical coding and error correction
+  summary: Code constructions, polar codes and efficient decoding.
+  detail: Our interests include finite-length performance, scaling behavior, weight distributions and decoding algorithms.
+- title: Quantum error correction
+  summary: Quantum LDPC codes, iterative decoding and erasure thresholds.
+  detail: We investigate code structure, degeneracy, efficient decoding and analytical characterization of thresholds.
+- title: Quantum computing
+  summary: Algorithmic foundations of fault-tolerant quantum computation.
+  detail: We explore how error correction and decoding can support reliable, scalable quantum computation.

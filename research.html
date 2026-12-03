@@ -1,0 +1,6 @@
+---
+layout: default
+title: Research
+permalink: /research/
+---
+<h1>Research</h1><p class="intro">Our work connects mathematical foundations with practical algorithms for reliable information processing.</p>{% for item in site.data.research %}<section class="entry"><h2>{{ item.title }}</h2><p>{{ item.detail }}</p></section>{% endfor %}

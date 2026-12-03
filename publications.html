@@ -1,0 +1,6 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<h1>Publications</h1><p class="intro">Selected research in classical and quantum coding theory.</p><p>A complete bibliographic list is being prepared. Research software and related projects are available on <a href="https://github.com/Hanwen-Yao">GitHub</a>.</p>{% for item in site.data.publications %}<article class="entry"><h3>{{ item.title }}</h3><p class="tag">{{ item.year }} · {{ item.topic }}</p></article>{% endfor %}
