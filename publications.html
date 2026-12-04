@@ -3,4 +3,29 @@ layout: default
 title: Publications
 permalink: /publications/
 ---
-<h1>Publications</h1><p class="intro">Selected research in classical and quantum coding theory.</p><p>A complete bibliographic list is being prepared. Research software and related projects are available on <a href="https://github.com/Hanwen-Yao">GitHub</a>.</p>{% for item in site.data.publications %}<article class="entry"><h3>{{ item.title }}</h3><p class="tag">{{ item.year }} · {{ item.topic }}</p></article>{% endfor %}
+<style>
+.publications-title {font-size:32px;font-weight:400;}
+.publication-year h2 {font-size:22px;font-weight:400;margin:30px 0 14px;}
+.publication-list {padding-left:25px;margin:0;}
+.publication-list li {padding-left:5px;margin:0 0 16px;}
+.publication-list li::marker {color:var(--muted);font-size:15px;}
+.publication-title {font-size:17px;font-weight:400;color:var(--ink);line-height:1.5;}
+.publication-meta {font-size:15px;color:var(--muted);line-height:1.6;margin:3px 0 0;}
+.publication-intro {font-size:15px;color:var(--muted);}
+</style>
+<h1 class="publications-title">Publications</h1>
+<p class="publication-intro">Full publication list: <a href="https://scholar.google.com/citations?hl=en&amp;user=eBDKurgAAAAJ">Google Scholar</a>.</p>
+{% assign years = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% for group in years %}
+<section class="publication-year">
+  <h2>{{ group.name }}</h2>
+  <ol class="publication-list">
+  {% for item in group.items %}
+    <li>
+      <div class="publication-title">{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</div>
+      <p class="publication-meta">{{ item.authors | escape | replace: 'H. Yao', '<strong>H. Yao</strong>' }} · <em>{{ item.venue | escape }}, {{ item.year }}</em></p>
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+{% endfor %}
