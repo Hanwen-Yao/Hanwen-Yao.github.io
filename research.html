@@ -3,27 +3,38 @@ layout: default
 title: Research
 permalink: /research/
 ---
+<style>
+.research-direction {padding: 28px 0; border-bottom: 1px solid var(--line);}
+.research-direction:last-child {border-bottom: 0;}
+.research-direction h2 {margin: 0 0 18px;}
+.research-direction-body {display: grid; grid-template-columns: minmax(0, 37fr) minmax(0, 63fr); gap: 32px; align-items: center;}
+.research-direction-body img {display: block; width: 100%; height: auto;}
+.research-direction-body p {margin: 0;}
+@media (max-width: 720px) {
+  .research-direction-body {grid-template-columns: 1fr; gap: 18px;}
+  .research-direction-body img {max-width: 460px; margin: 0 auto;}
+}
+</style>
 <h1>Research</h1>
 <p class="intro">Our research focuses on the theory and algorithms of error correction in classical and quantum systems.</p>
-<section class="entry">
-  <h2>Classical Error Correction</h2>
-  <p>We study the construction, analysis, and decoding of error-correcting codes for reliable communication and information processing.</p>
-  <p><strong>Research topics</strong></p>
-  <ul>
-    <li>Polar codes and code constructions</li>
-    <li>Finite-length performance and scaling laws</li>
-    <li>Weight distributions of error-correcting codes</li>
-    <li>Efficient decoding algorithms</li>
-  </ul>
+<section class="research-direction">
+  <h2>Polar Codes</h2>
+  <div class="research-direction-body">
+    <img src="{{ '/assets/images/research/polar_codes.svg' | relative_url }}" alt="Polar code encoding butterfly graph">
+    <p>We study the construction, analysis, and decoding of polar codes. Our research explores large polarization kernels, finite-length scaling behavior, weight distributions, and efficient decoding algorithms, with the goal of developing codes that approach fundamental information-theoretic limits with low computational complexity.</p>
+  </div>
 </section>
-<section class="entry">
-  <h2>Quantum Error Correction</h2>
-  <p>We investigate the theory and design of quantum error-correcting codes and efficient decoding algorithms, with the goal of enabling scalable fault-tolerant quantum computation.</p>
-  <p><strong>Research topics</strong></p>
-  <ul>
-    <li>Quantum low-density parity-check (QLDPC) codes</li>
-    <li>Iterative decoding and quantum degeneracy</li>
-    <li>Erasure thresholds and asymptotic code performance</li>
-    <li>Circuit-level decoding and fault-tolerant quantum computation</li>
-  </ul>
+<section class="research-direction">
+  <h2>Quantum LDPC Codes and Decoding</h2>
+  <div class="research-direction-body">
+    <img src="{{ '/assets/images/research/hypergraph_product.svg' | relative_url }}" alt="Hypergraph product of two classical Tanner graphs">
+    <p>We investigate the structure, performance, and decoding of quantum low-density parity-check (QLDPC) codes. Our research focuses on developing efficient decoding algorithms based on belief propagation, guided decimation, and cluster decomposition, as well as understanding the fundamental limits and erasure thresholds of quantum error-correcting codes.</p>
+  </div>
+</section>
+<section class="research-direction">
+  <h2>Fault-Tolerant Quantum Computing</h2>
+  <div class="research-direction-body">
+    <img src="{{ '/assets/images/research/surface_code_space_time.svg' | relative_url }}" alt="Repeated surface-code measurements and space-time decoding graph with a highlighted temporal fault">
+    <p>We explore practical approaches to scalable fault-tolerant quantum computing through the joint design of quantum error correction protocols and decoding algorithms. Our research includes circuit-level noise modeling, syndrome extraction circuits, sliding-window decoding, and the development of efficient error correction schemes under realistic noise models.</p>
+  </div>
 </section>
