@@ -1,6 +1,100 @@
-- title: Stabilizer-Assisted Inactivation Decoding of Quantum Error-Correcting Codes with Erasures
+- title: "Stabilizer-Assisted Inactivation Decoding of Quantum Error-Correcting Codes with Erasures"
+  authors: "G. Pech, M. Gökduman, H. Yao, H.D. Pfister"
+  venue: "ISIT"
   year: 2026
-  topic: Quantum error correction
-- title: Cluster Decomposition for Improved Erasure Decoding of QLDPC
+- title: "QUITS: A modular Qldpc code circUIT Simulator"
+  authors: "M. Kang, Y. Lin, H. Yao, M. Gökduman, A. Meinking, K. Brown"
+  venue: "Quantum"
+  year: 2025
+- title: "Cluster Decomposition for Improved Erasure Decoding of Quantum LDPC Codes"
+  authors: "H. Yao, M. Gökduman, H.D. Pfister"
+  venue: "IEEE Journal on Selected Areas in Information Theory"
+  year: 2025
+- title: "Decimation Strategies for Belief Propagation Decoding of Quantum LDPC Codes"
+  authors: "M. Alinia, D.G. Mitchell, H. Yao, H.D. Pfister"
+  venue: "ISTC"
+  year: 2025
+- title: "The Performance of Long Quantum LDPC Codes Based on the Hypergraph Product"
+  authors: "M. Gökduman, H. Yao, H.D. Pfister"
+  venue: "ISIT"
+  year: 2025
+- title: "Belief Propagation Decoding on a Sparsified Graph Ensemble of the Surface Code"
+  authors: "B. Zhang, H. Yao, H.D. Pfister"
+  venue: "ISIT"
+  year: 2025
+- title: "Erasure Decoding for Quantum LDPC Codes via Belief Propagation with Guided Decimation"
+  authors: "M. Gökduman, H. Yao, H.D. Pfister"
+  venue: "Allerton"
   year: 2024
-  topic: Quantum error correction
+- title: "Belief Propagation Decoding of Quantum LDPC Codes with Guided Decimation"
+  authors: "H. Yao, W.A. Laban, C. Häger, A.G.i Amat, H.D. Pfister"
+  venue: "ISIT"
+  year: 2024
+- title: "A Deterministic Algorithm for Computing the Weight Distribution of Polar Codes"
+  authors: "H. Yao, A. Fazeli, A. Vardy"
+  venue: "IEEE Transactions on Information Theory"
+  year: 2023
+- title: "Efficient Algorithms for the Bee-Identification Problem"
+  authors: "H.M. Kiah, A. Vardy, H. Yao"
+  venue: "IEEE Journal on Selected Areas in Information Theory"
+  year: 2023
+- title: "Polar Coded Modulation via Hybrid Bit Labeling"
+  authors: "H. Yao, J. Du, A. Vardy"
+  venue: "ISIT"
+  year: 2022
+- title: "List decoding of Arıkan's PAC codes"
+  authors: "H. Yao, A. Fazeli, A. Vardy"
+  venue: "Entropy"
+  year: 2021
+- title: "On the Number of Distinct k-Decks: Enumeration and Bounds"
+  authors: "J. Chrisnata, H.M. Kiah, S. Rao, A. Vardy, E. Yaakobi, H. Yao"
+  venue: "Advances in Mathematics of Communications"
+  year: 2021
+- title: "Polar List Decoding for Large Polarization Kernels"
+  authors: "B. Gupta, H. Yao, A. Fazeli, A. Vardy"
+  venue: "GLOBECOM"
+  year: 2021
+- title: "A Deterministic Algorithm for Computing the Weight Distribution of Polar Codes"
+  authors: "H. Yao, A. Fazeli, A. Vardy"
+  venue: "ISIT"
+  year: 2021
+- title: "Channel Combining for Nonstationary Polarization on Erasure Channels"
+  authors: "H. Yao, H. Mahdavifar, A. Fazeli, A. Vardy"
+  venue: "ISIT"
+  year: 2021
+- title: "List Decoding of Polar Codes: How Large Should the List Be to Achieve ML Decoding?"
+  authors: "A. Fazeli, A. Vardy, H. Yao"
+  venue: "ISIT"
+  year: 2021
+- title: "Efficient Bee Identification"
+  authors: "H.M. Kiah, A. Vardy, H. Yao"
+  venue: "ISIT"
+  year: 2021
+- title: "List decoding of Arıkan's PAC codes"
+  authors: "H. Yao, A. Fazeli, A. Vardy"
+  venue: "ISIT"
+  year: 2020
+- title: "Hardness of Successive-Cancellation Decoding of Linear Codes"
+  authors: "A. Fazeli, A. Vardy, H. Yao"
+  venue: "ISIT"
+  year: 2020
+- title: "Polar Codes with Balanced Codewords"
+  authors: "U. Gupta, H.M. Kiah, A. Vardy, H. Yao"
+  venue: "ISIT"
+  year: 2020
+- title: "Explicit Polar Codes with Small Scaling Exponent"
+  authors: "H. Yao, A. Fazeli, A. Vardy"
+  venue: "ISIT"
+  year: 2019
+- title: "Convolutional Decoding of Polar Codes"
+  authors: "A. Fazeli, A. Vardy, H. Yao"
+  venue: "ISIT"
+  year: 2019
+- title: "On the Number of Distinct k-Decks: Enumeration and Bounds"
+  authors: "J. Chrisnata, H.M. Kiah, S. Rao, A. Vardy, E. Yaakobi, H. Yao"
+  venue: "ISCIT"
+  year: 2019
+- title: "A List-Decoding Approach to Low-Complexity Soft Maximum-Likelihood Decoding of Cyclic Codes"
+  authors: "H. Yang, E. Liang, H. Yao, A. Vardy, D. Divsalar, R.D. Wesel"
+  venue: "GLOBECOM"
+  year: 2019
