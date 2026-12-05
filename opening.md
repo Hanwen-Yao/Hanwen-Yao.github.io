@@ -4,7 +4,7 @@ title: Opening
 permalink: /opening/
 ---
 <style>
-.opening-title {font-size:32px;font-weight:400;}
+.opening-title {font-size:32px;font-weight:600;}
 .opening-announcement {color:var(--accent);font-weight:500;}
 .opening-section {padding:24px 0;border-bottom:1px solid var(--line);}
 .opening-section:last-child {border-bottom:0;}
