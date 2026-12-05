@@ -4,7 +4,7 @@ title: Teaching
 permalink: /teaching/
 ---
 <style>
-.teaching-title {font-size:32px;font-weight:400;}
+.teaching-title {font-size:32px;font-weight:600;}
 .teaching-semester {font-size:22px;font-weight:400;margin:30px 0 16px;}
 .teaching-course {font-size:17px;font-weight:400;margin:0 0 8px;}
 .teaching-description {margin:0;}
