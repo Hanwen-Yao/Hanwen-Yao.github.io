@@ -4,7 +4,7 @@ title: Group
 permalink: /group/
 ---
 <style>
-.group-title {font-size:32px;font-weight:400;}
+.group-title {font-size:32px;font-weight:600;}
 .group-section {padding:24px 0;border-bottom:1px solid var(--line);}
 .group-section:last-child {border-bottom:0;}
 .group-section h2 {font-size:22px;font-weight:400;margin:0 0 20px;}
