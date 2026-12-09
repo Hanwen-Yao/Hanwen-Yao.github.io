@@ -16,7 +16,6 @@ permalink: /opening/
 <h1 class="opening-title">Opening</h1>
 <p class="opening-announcement">We are actively recruiting Ph.D. students for the 2027 admission cycle.</p>
 <p>We welcome motivated students and researchers interested in coding theory, quantum error correction, and fault-tolerant quantum computing.</p>
-<p class="opening-note">Due to the high volume of inquiries, I may not be able to respond to every email individually. Thank you for your understanding.</p>
 <section class="opening-section">
   <h2>Prospective Ph.D. Students</h2>
   <p>We are looking for self-motivated Ph.D. students interested in theoretical and algorithmic research in classical and quantum error correction. Students with backgrounds in electrical engineering, computer science, mathematics, physics, or related fields are encouraged to apply.</p>
