@@ -47,6 +47,5 @@ permalink: /opening/
 </section>
 <section class="opening-section">
   <h2>Contact</h2>
-  <p>For research and recruitment inquiries, please contact <a href="mailto:hanwen.yao@duke.edu">hanwen.yao@duke.edu</a>.</p>
-  <p class="opening-note">Please use my Duke email for now, as my Texas A&amp;M email account is not yet active.</p>
+  <p>For research and recruitment inquiries, please contact <a href="mailto:hyao@tamu.edu">hyao@tamu.edu</a>.</p>
 </section>
